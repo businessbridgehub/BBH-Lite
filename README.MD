@@ -1,5 +1,5 @@
-=== BBH Lite ===
-Contributors: bbhteam
+# BBH Lite
+Contributors: Jahid Shah
 Tags: blog, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, full-width-template, right-sidebar, sticky-post, threaded-comments, translation-ready, block-patterns, block-styles, wide-blocks, rtl-language-support
 Requires at least: 6.0
 Tested up to: 7.0
@@ -10,7 +10,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 BBH Lite is a lightweight, responsive WordPress theme built for performance, accessibility, and modern editing workflows. It supports the block editor with wide and full alignment, is compatible with Elementor and WooCommerce, and includes a multi-level navigation system, widgetized footer, and featured-image-based layouts for posts and pages.
 
-== Description ==
+## Description
 
 BBH Lite is a lightweight, responsive WordPress theme designed for performance, accessibility, and compatibility with modern WordPress editing features.
 
@@ -28,7 +28,8 @@ BBH Lite is a lightweight, responsive WordPress theme designed for performance, 
 * **Performance:** Zero jQuery dependency, optimized CSS and JavaScript with no external dependencies, print-optimized styles
 * **Internationalization:** Full translation support with POT file included, RTL language stylesheet included
 
-== Installation ==
+## Installation
+
 1. In your WordPress admin, navigate to **Appearance > Themes**.
 2. Click **Add New**, then **Upload Theme**.
 3. Choose the `bbh-lite.zip` file and click **Install Now**.
@@ -49,75 +50,39 @@ BBH Lite is a lightweight, responsive WordPress theme designed for performance, 
 4. Configure footer content and social links under **Appearance > Customize > Footer Builder**.
 5. Add widgets to the sidebar and footer columns under **Appearance > Widgets**.
 
-== Frequently Asked Questions ==
+## Frequently Asked Questions
 
-= Does this theme support Elementor? =
+### Does this theme support Elementor?
+
 Yes. BBH Lite is compatible with the Elementor page builder. Theme locations for header, footer, single post, and archive are registered so you can build custom layouts with Elementor Theme Builder.
 
-= Is it Gutenberg-ready? =
+### Is it Gutenberg-ready?
+
 Yes. The theme supports block styles, theme.json v2, wide/full alignment, block patterns, custom spacing units (px, em, rem, %, vh, vw), and appearance tools. The block editor styles match the front-end design.
 
-= Is jQuery required? =
+### Is jQuery required?
+
 No. All front-end JavaScript is written in vanilla JavaScript with no jQuery dependency. jQuery is only loaded within the Customizer preview for live-preview updates (admin-only, does not affect front-end performance).
 
-= How do I add social media links? =
+### How do I add social media links?
 Navigate to **Appearance > Customize > Footer Builder** and enter the full URL for each social platform you want to display: Facebook, Twitter/X, Instagram, LinkedIn, and YouTube. Icons appear automatically.
 
-= How do I customize the footer copyright text? =
+### How do I customize the footer copyright text?
 Go to **Appearance > Customize > Footer Builder** and enter your custom text in the Copyright Text field. Use `{{year}}` for the current year and `{{site}}` for your site name. Leave it empty to use the default format.
 
-= Does the theme support widgets? =
+### Does the theme support widgets?
 Yes. BBH Lite registers five widget areas: one main sidebar and four footer columns. Manage them via **Appearance > Widgets**.
 
-= How do I create a full-width page without a sidebar? =
+### How do I create a full-width page without a sidebar?
 When editing a page, look for **Page Attributes** in the right sidebar. Under **Template**, select **Full Width**. This removes the sidebar and gives you a full-width canvas for the block editor. You can also check the **Hide page title** checkbox to hide the page title on the front end.
 
-= Is the theme translation-ready? =
+### Is the theme translation-ready?
 Yes. The theme uses the `bbh-lite` text domain throughout. A POT file is included in the `languages` folder. You can create `.po` and `.mo` files for your language using tools like Poedit. RTL languages are supported with the included `rtl.css` file.
 
-= Does the theme meet accessibility standards? =
+### Does the theme meet accessibility standards?
 BBH Lite includes accessibility-focused features such as keyboard navigation, skip links, and ARIA attributes to enhance usability for a wide range of users.
 
-== Screenshots ==
-1. Homepage with navigation, post cards, and footer widgets.
-2. Single post with featured image hero layout.
-3. Mobile view with full-screen navigation overlay.
-
-== Changelog ==
-
-= 1.0.0 =
-Released: May 2026
-
-* Initial release.
-
-= 1.0.1 =
-
-* Improved keyboard accessibility and navigation behavior.
-* Refined layout spacing, alignment, and visual consistency.
-* Enhanced theme compatibility and compliance updates.
-
-= 1.0.2 =
-
-* Improved multi-level menu keyboard navigation and submenu accessibility.
-* Applied prefixing updates for global-scope items.
-* Minor code quality, accessibility, and compatibility refinements.
-
-= 1.0.3 =
-
-* Updated Theme URI and licensing information.
-* Updated compatibility metadata and documentation.
-* Minor refinements and maintenance improvements.
-
-= 1.0.4 =
-
-* Updated theme screenshot.
-* Minor CSS refinements and visual improvements.
-
-== Upgrade Notice ==
-
-The latest Version is compatible with previous version, So nothing to worry.
-
-== Credits ==
+## Credits
 
 * **System Fonts:** The theme uses system font stacks (-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif) which are pre-installed on users' devices and require no licensing.
 * **Social Icons:** SVG icons for Facebook, Twitter/X, Instagram, LinkedIn, and YouTube are from simpleicons.org (CC0 1.0 Universal License).
@@ -126,7 +91,7 @@ The latest Version is compatible with previous version, So nothing to worry.
 * Screenshot images are part of the theme demonstration assets and are used solely for illustrative purposes to showcase layout and design capabilities of BBH Lite. All images used in demo content remain the property of their respective creators where applicable.
 * Screenshot Credits: Theme screenshot includes demo imagery used for illustrative purposes. Some assets are sourced from royalty-free providers such as Pexels and are used under their respective licenses. Full attribution remains with original creators where required.
 
-== Copyright ==
+## Copyright
 
 BBH Lite WordPress Theme, (C) 2026 Jahid Shah.
 BBH Lite is distributed under the terms of the GNU GPL.
@@ -140,3 +105,11 @@ This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
+
+## Support Open Source
+
+Both the **BBH-Lite parent theme** and this [BBH-Lite-child](https://github.com/businessbridgehub/bbh-lite-child) theme are 100% free, open-source, and built to help any WordPress user—whether you are a blogger, business owner, or creator—build a fast, clean website without restrictions.
+
+If this theme helps you launch your project or simplifies your workflow, consider supporting our open-source work!
+
+[![Buy Me a Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=jahidshah&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=FFFFFF)](https://buymeacoffee.com/jahidshah)
